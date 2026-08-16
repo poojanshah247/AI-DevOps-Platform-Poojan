@@ -23,4 +23,4 @@ MSc IT Final Year Project
 Team:
 Laxmi Solanki
 Upasana Parmar
-Poojan Shah
+Poojan
